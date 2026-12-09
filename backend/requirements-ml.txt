@@ -1,0 +1,3 @@
+# Instale o PyTorch de CPU antes deste arquivo, na ordem descrita no README.
+# Install the CPU build of PyTorch before this file, in the order given in the README.
+ultralytics==8.4.231

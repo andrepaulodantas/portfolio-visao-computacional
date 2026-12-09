@@ -1,0 +1,82 @@
+[
+  {
+    "id": "gotanda",
+    "file": "gotanda.jpg",
+    "title": {
+      "pt": "Plataforma em Gotanda",
+      "en": "Gotanda platform"
+    },
+    "credit": {
+      "pt": "nesnad — CC BY 3.0 — Wikimedia Commons",
+      "en": "nesnad — CC BY 3.0 — Wikimedia Commons"
+    },
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "author": "nesnad",
+    "source": "https://commons.wikimedia.org/wiki/File:Jr_gotanda_station_platform_and_train_june_2014.jpg"
+  },
+  {
+    "id": "taichung",
+    "file": "taichung.jpg",
+    "title": {
+      "pt": "Calçada em Taichung",
+      "en": "Taichung sidewalk"
+    },
+    "credit": {
+      "pt": "玄史生 — CC0 — Wikimedia Commons",
+      "en": "玄史生 — CC0 — Wikimedia Commons"
+    },
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "author": "玄史生",
+    "source": "https://commons.wikimedia.org/wiki/File:Visitors_on_Sidewalk_Walking_to_Greater_Taichung_International_Expo_Center_20150801.jpg"
+  },
+  {
+    "id": "retriever",
+    "file": "retriever.jpg",
+    "title": {
+      "pt": "Golden retriever",
+      "en": "Golden retriever"
+    },
+    "credit": {
+      "pt": "Barras — CC BY 3.0 — Wikimedia Commons",
+      "en": "Barras — CC BY 3.0 — Wikimedia Commons"
+    },
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "author": "Barras",
+    "source": "https://commons.wikimedia.org/wiki/File:A_Golden_Retriever-9_(Barras).JPG"
+  },
+  {
+    "id": "bus",
+    "file": "bus.jpg",
+    "title": {
+      "pt": "Ônibus em El Gouna",
+      "en": "Bus in El Gouna"
+    },
+    "credit": {
+      "pt": "Marc Ryckaert — CC BY 3.0 — Wikimedia Commons",
+      "en": "Marc Ryckaert — CC BY 3.0 — Wikimedia Commons"
+    },
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "author": "Marc Ryckaert",
+    "source": "https://commons.wikimedia.org/wiki/File:El_Gouna_Bus_R01.jpg"
+  },
+  {
+    "id": "sintetico",
+    "file": "sintetico.png",
+    "title": {
+      "pt": "Figura sintética",
+      "en": "Synthetic figure"
+    },
+    "credit": {
+      "pt": "Desenhada com OpenCV para este repositório. Licença MIT, junto com o código.",
+      "en": "Drawn with OpenCV for this repository. MIT license, same as the code."
+    },
+    "license": "MIT",
+    "license_url": "https://opensource.org/license/mit",
+    "author": "André Paulo Dantas de Araújo",
+    "source": ""
+  }
+]

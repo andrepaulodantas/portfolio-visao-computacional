@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+.venv/
+venv/
+backend/.venv/
+backend/.cache/
+
+# Pesos e exportações do modelo. Baixados na primeira execução.
+*.pt
+*.pth
+*.onnx
+*.engine
+*.mlpackage
+*.tflite
+*.torchscript
+runs/
+
+# Node
+node_modules/
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+*.tsbuildinfo
+
+# Ambiente local
+.env
+.env.*
+!.env.example
+
+# Sistema e editores
+.DS_Store
+.idea/
+.vscode/

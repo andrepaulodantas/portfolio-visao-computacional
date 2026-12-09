@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    radial-gradient(900px 420px at 0% -10%, rgba(230, 162, 60, 0.09), transparent 55%),
+    #14120e;
+  color: #f4f0e6;
+  font-family: Inter, "Liberation Sans", "DejaVu Sans", sans-serif;
+}
+
+h1,
+h2,
+h3 {
+  font-family: "Liberation Serif", "DejaVu Serif", Georgia, serif;
+}
+
+:focus-visible {
+  outline: 2px solid #e6a23c;
+  outline-offset: 2px;
+}
+
+input[type="range"] {
+  accent-color: #e6a23c;
+  width: 100%;
+}
