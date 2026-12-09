@@ -1,42 +1,42 @@
 # Detecta
 
-Demonstração local de detecção de objetos para o portfólio de **André Paulo Dantas de Araújo**.
 Local object-detection demo for the portfolio of **André Paulo Dantas de Araújo**.
+Demonstração local de detecção de objetos para o portfólio de **André Paulo Dantas de Araújo**.
 
-A interface recebe uma fotografia, desenha as caixas e lista classe, escore e tempo de inferência.
 The interface takes a photograph, draws the boxes and lists class, score and inference time.
+A interface recebe uma fotografia, desenha as caixas e lista classe, escore e tempo de inferência.
 
-![Detecção na amostra de Taichung: pessoas e carros com caixas, tabela de escores, limiar de confiança e tempo de inferência. / Detection on the Taichung sample: people and cars with boxes, a score table, the confidence threshold and the inference time.](docs/screenshot.png)
+![Detection on the Taichung sample: people and cars with boxes, a score table, the confidence threshold and the inference time. / Detecção na amostra de Taichung: pessoas e carros com caixas, tabela de escores, limiar de confiança e tempo de inferência.](docs/screenshot.png)
 
-*Amostra de calçada em Taichung (玄史生, CC0), limiar 0,35, modelo YOLO26n em CPU. As fotografias e as licenças estão na seção de amostras. / Taichung sidewalk sample (玄史生, CC0), threshold 0.35, YOLO26n on CPU. Photographs and licenses are listed with the samples.*
+*Taichung sidewalk sample (玄史生, CC0), threshold 0.35, YOLO26n on CPU. Photographs and licenses are listed with the samples. / Amostra de calçada em Taichung (玄史生, CC0), limiar 0,35, modelo YOLO26n em CPU. As fotografias e as licenças estão na seção de amostras.*
 
-## Arquitetura / Architecture
+## Architecture / Arquitetura
 
 ```mermaid
 flowchart LR
   subgraph browser [Next.js]
-    UI[Upload ou amostra]
-    Painel[Tabela, limiar e tempo]
+    UI[Upload or sample / Upload ou amostra]
+    Painel[Table, threshold and time / Tabela, limiar e tempo]
   end
   subgraph api [FastAPI]
     Detect["POST /detect"]
     Modo{DETECTOR}
     Yolo[Ultralytics YOLO]
-    Contorno[OpenCV contornos]
-    Anota[Caixas e JPEG anotado]
+    Contorno[OpenCV contours / OpenCV contornos]
+    Anota[Boxes and annotated JPEG / Caixas e JPEG anotado]
   end
-  UI -->|imagem e confiança| Detect
+  UI -->|image and confidence / imagem e confiança| Detect
   Detect --> Modo
-  Modo -->|yolo ou auto| Yolo
+  Modo -->|yolo or auto / yolo ou auto| Yolo
   Modo -->|fallback| Contorno
   Yolo --> Anota
   Contorno --> Anota
   Anota --> Painel
 ```
 
-O navegador envia a imagem ao `POST /detect`. Com `DETECTOR=auto` (padrão) a API carrega o YOLO na primeira chamada e guarda os pesos em `backend/.cache/weights/`, diretório ignorado pelo Git. Se os pesos ou a Ultralytics não estiverem disponíveis, ou se `DETECTOR=fallback`, entra o detector de contornos do OpenCV. Os testes e o GitHub Actions usam só esse caminho e não baixam checkpoint.
-
 The browser posts the image to `POST /detect`. With `DETECTOR=auto` (the default) the API loads YOLO on the first call and stores the weights in `backend/.cache/weights/`, which Git ignores. If the weights or Ultralytics are missing, or if `DETECTOR=fallback`, the OpenCV contour detector runs instead. Tests and GitHub Actions use only that path and do not download a checkpoint.
+
+O navegador envia a imagem ao `POST /detect`. Com `DETECTOR=auto` (padrão) a API carrega o YOLO na primeira chamada e guarda os pesos em `backend/.cache/weights/`, diretório ignorado pelo Git. Se os pesos ou a Ultralytics não estiverem disponíveis, ou se `DETECTOR=fallback`, entra o detector de contornos do OpenCV. Os testes e o GitHub Actions usam só esse caminho e não baixam checkpoint.
 
 ---
 
